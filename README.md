@@ -19,7 +19,7 @@ I'm **Ahmed Zotrix** — a software engineer & independent open-source studio bu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/zotrixhexawi-sudo/byteloom">ByteLoom</a></strong> <code>MIT</code>
+      <strong><a href="https://github.com/ahmedzotrix/byteloom">ByteLoom</a></strong> <code>MIT</code>
       <br />
       <em>Local-First 30-Node Visual File Pipeline Studio</em>
       <br /><br />
@@ -28,7 +28,7 @@ I'm **Ahmed Zotrix** — a software engineer & independent open-source studio bu
       <sub><code>TypeScript</code> · <code>React 19</code> · <code>WebCrypto</code> · <code>Canvas 2D</code> · <code>LTR/RTL</code></sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/zotrixhexawi-sudo/ZotrixAnime-Releases">Zotrix Multi-Platform Releases</a></strong>
+      <strong><a href="https://github.com/ahmedzotrix/ZotrixAnime-Releases">Zotrix Multi-Platform Releases</a></strong>
       <br />
       <em>Cross-Device Media &amp; Static Portal Ecosystem</em>
       <br /><br />
