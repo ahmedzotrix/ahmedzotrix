@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <radialGradient id="obsidian-bg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#22252B" />
+      <stop offset="100%" stop-color="#111214" />
+    </radialGradient>
+    <pattern id="micro-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#2A2D34" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Matte Obsidian Ground -->
+  <rect width="1024" height="1024" fill="url(#obsidian-bg)" />
+  <rect width="1024" height="1024" fill="url(#micro-grid)" />
+
+  <!-- Subtle Outer Precision Ring (Safe inside GitHub Circular Crop) -->
+  <circle cx="512" cy="512" r="414" stroke="#2D3139" stroke-width="4" />
+  <circle cx="512" cy="512" r="392" stroke="#22252C" stroke-width="2" stroke-dasharray="10 14" />
+
+  <!-- Geometric Architectural "AZ" Monogram (Centered with ~25% circular crop margin) -->
+  <g transform="translate(232, 262)">
+    <!-- Architectural 'A' Frame (Left) -->
+    <path
+      d="M 40 436 L 188 64 L 254 64 L 312 214"
+      stroke="#F4F3EF"
+      stroke-width="46"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+      fill="none"
+    />
+    <!-- 'A' Crossbar in Signal Vermilion -->
+    <line x1="112" y1="302" x2="278" y2="302" stroke="#D44720" stroke-width="40" stroke-linecap="square" />
+
+    <!-- Architectural 'Z' Frame (Right, interlocked cleanly with 'A') -->
+    <path
+      d="M 278 160 L 520 160 L 306 436 L 524 436"
+      stroke="#F4F3EF"
+      stroke-width="46"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+      fill="none"
+    />
+
+    <!-- Precision Signal Vermilion Vertex Accent Node -->
+    <rect x="492" y="132" width="52" height="52" rx="12" fill="#D44720" />
+    <circle cx="518" cy="158" r="10" fill="#141517" />
+  </g>
+</svg>
