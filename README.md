@@ -19,13 +19,13 @@ I'm **Ahmed Zotrix** — a software engineer & independent open-source studio bu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/ahmedzotrix/byteloom">ByteLoom</a></strong> <code>MIT</code>
+      <strong><a href="https://github.com/ahmedzotrix/byteloom">ByteLoom v3.0</a></strong> <code>MIT</code>
       <br />
-      <em>Local-First 30-Node Visual File Pipeline Studio</em>
+      <em>Local-First 40-Node Visual File Pipeline Studio</em>
       <br /><br />
-      Process Images, PDFs, Audio WAV, QR codes, Markdown, CSV/JSON, PII redaction, Magic-Byte forensics &amp; offline Self-Decrypting HTML Vaults <strong>100% locally in the browser (0 B uploaded)</strong>.
+      Smart multi-branch routing, Images/GIF/Cutouts, PDF.js pixel redaction, SQLite-WASM SQL, Bilingual Arabic/English OCR, Audio WAV, PII scrubbing &amp; offline Self-Decrypting HTML Vaults — <strong>100% local PWA + CLI (0 B uploaded)</strong>.
       <br /><br />
-      <sub><code>TypeScript</code> · <code>React 19</code> · <code>WebCrypto</code> · <code>Canvas 2D</code> · <code>LTR/RTL</code></sub>
+      <sub><code>TypeScript</code> · <code>React 19</code> · <code>SQLite WASM</code> · <code>WebCrypto</code> · <code>LTR/RTL</code></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/ahmedzotrix/ZotrixAnime-Releases">Zotrix Multi-Platform Releases</a></strong>
