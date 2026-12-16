@@ -3,58 +3,65 @@
     <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.1" fill="#D0CDC3" />
     </pattern>
+    <linearGradient id="az-verm-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F05D32" />
+      <stop offset="100%" stop-color="#C83E18" />
+    </linearGradient>
   </defs>
 
   <rect width="1200" height="280" rx="14" fill="#F3F2EE" />
   <rect width="1200" height="280" rx="14" fill="url(#grid-light)" />
   <rect x="0.5" y="0.5" width="1199" height="279" rx="13.5" stroke="#DAD7CE" />
 
-  <!-- Architectural AZ Monogram Emblem -->
+  <!-- Matching Precision AZ Monogram Emblem -->
   <g transform="translate(56, 62)">
-    <rect width="156" height="156" rx="26" fill="#18191B" />
-    <g transform="translate(26, 32) scale(0.185)">
-      <path d="M 40 436 L 188 64 L 254 64 L 312 214" stroke="#F4F3EF" stroke-width="48" stroke-linecap="square" fill="none" />
-      <line x1="112" y1="302" x2="278" y2="302" stroke="#D44720" stroke-width="42" stroke-linecap="square" />
-      <path d="M 278 160 L 520 160 L 306 436 L 524 436" stroke="#F4F3EF" stroke-width="48" stroke-linecap="square" fill="none" />
-      <rect x="492" y="132" width="54" height="54" rx="12" fill="#D44720" />
+    <rect width="156" height="156" rx="28" fill="#14161A" />
+    <g transform="translate(-8, -8) scale(0.168)">
+      <polygon points="303,582 385,582 403,646 285,646" fill="url(#az-verm-l)" />
+      <path d="M 190 728 L 308 296 L 380 296 L 498 728 L 423 728 L 344 439 L 265 728 Z" fill="#F5F4F0" />
+      <path d="M 536 296 L 834 296 L 834 364 L 624 660 L 834 660 L 834 728 L 536 728 L 536 660 L 746 364 L 536 364 Z" fill="#F5F4F0" />
+      <polygon points="784,660 834,660 834,728 736,728" fill="url(#az-verm-l)" />
     </g>
   </g>
 
-  <!-- Identity Typography -->
-  <g transform="translate(248, 84)">
-    <text x="0" y="36" fill="#18191B" font-family="Rubik, system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Ahmed Zotrix</text>
-    <text x="296" y="32" fill="#656870" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="500">@zotrixhexawi-sudo</text>
+  <!-- Timeless Multi-Project Builder Identity -->
+  <g transform="translate(248, 80)">
+    <text x="0" y="38" fill="#18191B" font-family="Rubik, system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Ahmed Zotrix</text>
+    <text x="0" y="80" fill="#4B4D54" font-family="Rubik, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500">Software Engineer · Local-First Open-Source Tools · Cross-Platform Systems</text>
 
-    <text x="0" y="78" fill="#4B4D54" font-family="Rubik, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500">Open-Source Systems Builder · Local-First Browser Tools · Bilingual LTR/RTL Craft</text>
+    <g transform="translate(0, 108)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+      <rect width="134" height="31" rx="6" fill="#FAF9F6" stroke="#DAD7CE" />
+      <circle cx="15" cy="15.5" r="3.8" fill="#C8401B" />
+      <text x="27" y="20" fill="#18191B">OPEN SOURCE</text>
 
-    <g transform="translate(0, 104)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
-      <rect width="128" height="28" rx="5" fill="#FAF9F6" stroke="#DAD7CE" />
-      <circle cx="14" cy="14" r="3.5" fill="#C8401B" />
-      <text x="25" y="18" fill="#18191B">BYTELOOM v2</text>
+      <rect x="144" width="134" height="31" rx="6" fill="#FAF9F6" stroke="#DAD7CE" />
+      <circle cx="159" cy="15.5" r="3.8" fill="#1E5AA8" />
+      <text x="171" y="20" fill="#18191B">LOCAL-FIRST</text>
 
-      <rect x="138" width="118" height="28" rx="5" fill="#FAF9F6" stroke="#DAD7CE" />
-      <circle cx="152" cy="14" r="3.5" fill="#1E5AA8" />
-      <text x="163" y="18" fill="#18191B">TYPESCRIPT</text>
+      <rect x="288" width="126" height="31" rx="6" fill="#FAF9F6" stroke="#DAD7CE" />
+      <circle cx="303" cy="15.5" r="3.8" fill="#1B7A54" />
+      <text x="315" y="20" fill="#18191B">FULL-STACK</text>
 
-      <rect x="266" width="118" height="28" rx="5" fill="#FAF9F6" stroke="#DAD7CE" />
-      <circle cx="280" cy="14" r="3.5" fill="#1B7A54" />
-      <text x="291" y="18" fill="#18191B">WEBCRYPTO</text>
-
-      <rect x="394" width="122" height="28" rx="5" fill="#FAF9F6" stroke="#DAD7CE" />
-      <circle cx="408" cy="14" r="3.5" fill="#0F766E" />
-      <text x="419" y="18" fill="#18191B">LOCAL-FIRST</text>
+      <rect x="424" width="120" height="31" rx="6" fill="#FAF9F6" stroke="#DAD7CE" />
+      <circle cx="439" cy="15.5" r="3.8" fill="#0F766E" />
+      <text x="451" y="20" fill="#18191B">EN · العربية</text>
     </g>
   </g>
 
-  <!-- Architectural Node Telemetry Accent -->
-  <g transform="translate(972, 54)">
-    <path d="M24 38 C 72 38, 86 116, 134 116" stroke="#C8401B" stroke-width="2.5" fill="none" />
-    <path d="M24 142 C 74 142, 86 116, 134 116" stroke="#8E8B82" stroke-width="2" stroke-dasharray="4 4" fill="none" />
-    <rect x="0" y="20" width="48" height="36" rx="6" fill="#FFFFFF" stroke="#DAD7CE" />
-    <circle cx="24" cy="38" r="4.5" fill="#1E5AA8" />
-    <rect x="0" y="124" width="48" height="36" rx="6" fill="#FFFFFF" stroke="#DAD7CE" />
-    <circle cx="24" cy="142" r="4.5" fill="#1B7A54" />
-    <rect x="122" y="92" width="60" height="48" rx="7" fill="#FFFFFF" stroke="#C8401B" stroke-width="1.6" />
-    <circle cx="152" cy="116" r="6" fill="#C8401B" />
+  <!-- Swiss Architectural Spec Ledger -->
+  <g transform="translate(926, 62)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="0" y="0" width="218" height="156" rx="10" fill="#FAF9F6" stroke="#DAD7CE" />
+    <line x1="0" y1="52" x2="218" y2="52" stroke="#DAD7CE" />
+    <line x1="0" y1="104" x2="218" y2="104" stroke="#DAD7CE" />
+
+    <text x="18" y="22" fill="#656870" font-size="10.5" font-weight="600">FOCUS</text>
+    <text x="18" y="40" fill="#18191B" font-size="13" font-weight="600">PRIVACY &amp; WEB TOOLS</text>
+
+    <text x="18" y="74" fill="#656870" font-size="10.5" font-weight="600">STACK</text>
+    <text x="18" y="92" fill="#18191B" font-size="13" font-weight="600">TS · REACT · PY · WASM</text>
+
+    <text x="18" y="126" fill="#656870" font-size="10.5" font-weight="600">STATUS</text>
+    <circle cx="23" cy="139.5" r="4" fill="#C8401B" />
+    <text x="34" y="144" fill="#18191B" font-size="13" font-weight="600">SHIPPING OPEN SOURCE</text>
   </g>
 </svg>

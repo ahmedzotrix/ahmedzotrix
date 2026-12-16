@@ -3,58 +3,59 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Ahmed Zotrix — Open-Source Systems & Local-First Tooling Builder" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Ahmed Zotrix — Open-Source Software Engineer & Local-First Builder" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 </div>
 
 <br />
 
-I'm **Ahmed Zotrix** — a software builder focused on **local-first browser engineering, privacy-respecting open-source tools, cross-platform apps, and precision bilingual (`English LTR` + `Arabic RTL`) software**.
+I'm **Ahmed Zotrix** — a software engineer & independent open-source studio builder focused on **local-first browser utilities, cross-platform apps, developer workbenches, and bilingual (`English LTR` + `Arabic RTL`) software**.
 
 ---
 
-### Flagship Open-Source Release
+### Open-Source Projects & Releases
 
 <table>
   <tr>
-    <td width="62%" valign="top">
-      <a href="https://github.com/zotrixhexawi-sudo/byteloom"><strong>ByteLoom v2.0</strong></a> — <em>Next-Gen Local Visual File Pipeline Studio</em>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/zotrixhexawi-sudo/byteloom">ByteLoom</a></strong> <code>MIT</code>
+      <br />
+      <em>Local-First 30-Node Visual File Pipeline Studio</em>
       <br /><br />
-      Chain <strong>30 real client-side processing nodes</strong> for Images (WebP, EXIF strip, smart crop, contact sheets), PDFs (merge, extract, split, wipe metadata, stamp), Audio WAV normalization, Batch QR codes, Markdown-to-HTML, CSV/JSON/Diff, deterministic PII redaction, Magic-Byte forensics, and <strong>Zero-Server Self-Decrypting HTML Vaults</strong> — <strong>100% offline in your browser with 0 B uploaded</strong>.
+      Process Images, PDFs, Audio WAV, QR codes, Markdown, CSV/JSON, PII redaction, Magic-Byte forensics &amp; offline Self-Decrypting HTML Vaults <strong>100% locally in the browser (0 B uploaded)</strong>.
       <br /><br />
-      <a href="https://zotrixhexawi-sudo.github.io/byteloom/">
-        <img src="https://img.shields.io/badge/Launch_Live_Demo-C8401B?style=flat-square&logo=googlechrome&logoColor=white" alt="Launch Live Demo" />
-      </a>
-      <a href="https://github.com/zotrixhexawi-sudo/byteloom">
-        <img src="https://img.shields.io/badge/Star_on_GitHub-18191B?style=flat-square&logo=github&logoColor=white" alt="Star on GitHub" />
-      </a>
-      <a href="https://github.com/zotrixhexawi-sudo/byteloom/releases/tag/v2.0.0">
-        <img src="https://img.shields.io/badge/Release-v2.0.0-166534?style=flat-square" alt="v2.0.0 Release" />
-      </a>
+      <sub><code>TypeScript</code> · <code>React 19</code> · <code>WebCrypto</code> · <code>Canvas 2D</code> · <code>LTR/RTL</code></sub>
     </td>
-    <td width="38%" valign="middle" align="center">
-      <a href="https://github.com/zotrixhexawi-sudo/byteloom">
-        <img src="https://raw.githubusercontent.com/zotrixhexawi-sudo/byteloom/main/docs/screenshots/byteloom-en-light.png" alt="ByteLoom v2.0 Workbench" width="100%" />
-      </a>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/zotrixhexawi-sudo/ZotrixAnime-Releases">Zotrix Multi-Platform Releases</a></strong>
+      <br />
+      <em>Cross-Device Media &amp; Static Portal Ecosystem</em>
+      <br /><br />
+      Permanent multi-platform Android Phone &amp; Android TV distributions paired with lightweight static web control panels and automated release channels.
+      <br /><br />
+      <sub><code>Android</code> · <code>Android TV</code> · <code>Static Web</code> · <code>CI/CD</code></sub>
     </td>
   </tr>
 </table>
 
+> **Building Next:** More zero-bloat, privacy-respecting open-source tools across developer workflows, browser engines, and cross-platform utilities — star or follow to catch upcoming launches.
+
 ---
 
-### Engineering Craft & Focus
+### Core Stack & Craft
 
-| Domain | Core Stack & Architecture |
+| Area | Technologies & Focus |
 |---|---|
-| **Local-First Browser Engines** | TypeScript, React 19, Vite, WebCrypto (`AES-256-GCM` / `PBKDF2`), Canvas 2D, WebAudio, WASM |
-| **Systems & Automation** | Node.js, Python, Static Deployments, Cross-Platform App Tooling, CI/CD Pipelines |
-| **Interface & Design Discipline** | Operate-Mode Workbench UIs, WCAG 2.2 AA Contrast, True Mirrored Arabic (RTL) & English (LTR) |
+| **Web & Local-First Engines** | TypeScript, React, Vite, WebCrypto (`AES-256-GCM` / `PBKDF2`), Canvas 2D, WebAudio, WebAssembly |
+| **Systems & Automation** | Node.js, Python, CLI Utilities, Static Hosting, GitHub Actions, Automated Release Pipelines |
+| **Cross-Platform & Mobile** | Android Phone / TV Distribution, Responsive PWAs, Desktop-Grade Web Workbenches |
+| **Interface Craft** | Precision Operate-Mode UIs, WCAG 2.2 AA Contrast, True Mirrored Arabic (`RTL`) & English (`LTR`) |
 
 ---
 
-### Engineering Principles
+### Principles
 
-- **Zero-Upload Privacy by Default** — If computation can run on the user's own hardware, their files never leave their device.
-- **Instant Verifiable Proof** — Open-source tools should prove their value in 5 seconds via a live demo and real unit tests, not marketing buzzwords.
-- **Global & Arabic Craft Parity** — Clean typographic hierarchy, logical flow mirroring, and zero broken numerals in bilingual interfaces.
+- **Privacy by Architecture** — If data can stay on the user's device, it never touches a server.
+- **Zero-Friction Proof** — Ship real working software with instant demos, clean docs, and automated tests.
+- **Multi-Project Longevity** — Modular, maintainable codebases crafted to grow into a full open-source suite.

@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
   <defs>
-    <radialGradient id="obsidian-bg" cx="35%" cy="28%" r="75%">
-      <stop offset="0%" stop-color="#22252B" />
-      <stop offset="100%" stop-color="#111214" />
+    <radialGradient id="studio-ground" cx="32%" cy="24%" r="82%">
+      <stop offset="0%" stop-color="#22252C" />
+      <stop offset="56%" stop-color="#14161A" />
+      <stop offset="100%" stop-color="#0C0D10" />
     </radialGradient>
-    <pattern id="micro-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.4" fill="#2A2D34" opacity="0.55" />
-    </pattern>
+    <linearGradient id="platinum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="58%" stop-color="#F2F0EB" />
+      <stop offset="100%" stop-color="#D8D5CD" />
+    </linearGradient>
+    <linearGradient id="vermilion" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F05D32" />
+      <stop offset="100%" stop-color="#C83E18" />
+    </linearGradient>
+    <filter id="mark-depth" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.46" />
+    </filter>
   </defs>
 
-  <!-- Matte Obsidian Ground -->
-  <rect width="1024" height="1024" fill="url(#obsidian-bg)" />
-  <rect width="1024" height="1024" fill="url(#micro-grid)" />
+  <!-- Studio Obsidian Backdrop -->
+  <rect width="1024" height="1024" fill="url(#studio-ground)" />
 
-  <!-- Subtle Outer Precision Ring (Safe inside GitHub Circular Crop) -->
-  <circle cx="512" cy="512" r="414" stroke="#2D3139" stroke-width="4" />
-  <circle cx="512" cy="512" r="392" stroke="#22252C" stroke-width="2" stroke-dasharray="10 14" />
+  <!-- Whisper-Subtle Architectural Bezel (Clean inside circular GitHub crop) -->
+  <circle cx="512" cy="512" r="444" stroke="#FFFFFF" stroke-opacity="0.075" stroke-width="2" />
 
-  <!-- Geometric Architectural "AZ" Monogram (Centered with ~25% circular crop margin) -->
-  <g transform="translate(232, 262)">
-    <!-- Architectural 'A' Frame (Left) -->
+  <!-- Mathematically Unified Geometric AZ Monogram (center 512,512 · y=296..728 · gap=38px) -->
+  <g filter="url(#mark-depth)">
+    <!-- Vermilion Crossbar painted BEHIND A's legs (0px overhang, 0px anti-alias seam) -->
+    <polygon points="303,582 385,582 403,646 285,646" fill="url(#vermilion)" />
+
+    <!-- Letter A: Strictly parallel legs (72.4px uniform optical weight, x: 190..498) -->
     <path
-      d="M 40 436 L 188 64 L 254 64 L 312 214"
-      stroke="#F4F3EF"
-      stroke-width="46"
-      stroke-linecap="square"
-      stroke-linejoin="miter"
-      fill="none"
-    />
-    <!-- 'A' Crossbar in Signal Vermilion -->
-    <line x1="112" y1="302" x2="278" y2="302" stroke="#D44720" stroke-width="40" stroke-linecap="square" />
-
-    <!-- Architectural 'Z' Frame (Right, interlocked cleanly with 'A') -->
-    <path
-      d="M 278 160 L 520 160 L 306 436 L 524 436"
-      stroke="#F4F3EF"
-      stroke-width="46"
-      stroke-linecap="square"
-      stroke-linejoin="miter"
-      fill="none"
+      d="M 190 728 L 308 296 L 380 296 L 498 728 L 423 728 L 344 439 L 265 728 Z"
+      fill="url(#platinum)"
     />
 
-    <!-- Precision Signal Vermilion Vertex Accent Node -->
-    <rect x="492" y="132" width="52" height="52" rx="12" fill="#D44720" />
-    <circle cx="518" cy="158" r="10" fill="#141517" />
+    <!-- Letter Z: Dead-horizontal 68px bars, 71.8px diagonal, flush x=834 (x: 536..834) -->
+    <path
+      d="M 536 296 L 834 296 L 834 364 L 624 660 L 834 660 L 834 728 L 536 728 L 536 660 L 746 364 L 536 364 Z"
+      fill="url(#platinum)"
+    />
+
+    <!-- Vermilion Foot Bevel strictly parallel to Z's 54.7° diagonal (identical gradient) -->
+    <polygon points="784,660 834,660 834,728 736,728" fill="url(#vermilion)" />
   </g>
 </svg>
